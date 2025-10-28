@@ -1,126 +1,104 @@
-Evaluation – Architecture et Programmation Java
-Description
+# 📊 Evaluation – Architecture et Programmation Java
 
-Ce projet contient trois exercices pratiques réalisés en Java, visant à développer des applications de gestion avec une architecture orientée objet et services. Chaque exercice comprend :
+## 📝 Description du Projet
 
-Une couche persistance (entités et relations)
+Ce projet contient trois applications Java développées suivant les principes de l'architecture orientée objet et des services. Chaque exercice met en œuvre une architecture en couches avec une séparation claire des responsabilités.
 
-Une couche service (logique métier)
+## 🏗️ Architecture du Projet
 
-Un programme de test avec affichage des résultats
+/Evaluation
+│
+├── /src
+│ ├── /main/java/ma/projet/classes # Couche Métier - Entités et Relations
+│ ├── /main/java/ma/projet/service # Couche Service - Logique Métier
+│ ├── /main/java/ma/projet/dao # Couche Persistance - Interface DAO
+│ └── /main/java/ma/projet/test # Programme de Test et Démonstration
+│
+├── /screens # Captures d'écran des exécutions
+├── pom.xml # Configuration Maven
+└── README.md # Documentation du projet
 
-Des captures d’écran d’exécution sont fournies pour illustrer le fonctionnement.
 
-Exercice 1 – Gestion de stock d’un magasin de produits informatiques
+## 🎯 Exercice 1 – Gestion de Stock Informatique
 
-Contexte :
-Développer une application pour gérer les produits, catégories, commandes et lignes de commandes d’un magasin informatique.
+### Contexte
+Développement d'un système de gestion de stock pour un magasin de produits informatiques avec gestion des commandes et catégories.
 
-Fonctionnalités :
+### Fonctionnalités Implémentées
+- ✅ Affichage des produits par catégorie
+- ✅ Gestion des commandes et lignes de commande
+- ✅ Recherche des produits commandés entre deux dates
+- ✅ Filtrage des produits par prix (> 100 DH)
 
-Affichage des produits par catégorie
+### Exemple de Sortie
 
-Affichage des produits commandés dans une commande donnée
-
-Affichage des produits commandés entre deux dates
-
-Affichage des produits dont le prix est supérieur à 100 DH
-
-Exemple d’affichage :
-
-Commande : 4     Date : 14 Mars 2013
+Commande : 4 Date : 14 Mars 2013
 Liste des produits :
-Référence   Prix    Quantité
-ES12        120 DH  7
-ZR85        100 DH  14
-EE85        200 DH  5
+Référence Prix Quantité
+ES12 120 DH 7
+ZR85 100 DH 14
+EE85 200 DH 5
 
 
-Screenshots :<img width="960" height="540" alt="CAP11" src="https://github.com/user-attachments/assets/60c72509-f485-4d04-a6b7-b889122532eb" />
+## 🎯 Exercice 2 – Gestion de Projets
 
+### Contexte
+Application de suivi du temps passé sur les projets et calcul des coûts pour un bureau d'études.
 
+### Fonctionnalités Implémentées
+- ✅ Suivi des tâches planifiées vs réalisées
+- ✅ Affichage des tâches par employé
+- ✅ Filtrage des tâches par prix et dates
+- ✅ Calcul des coûts globaux des projets
 
-Exercice 2 – Gestion de projets
+### Exemple de Sortie
 
-Contexte :
-Suivre le temps passé sur les projets et calculer les coûts globaux d’un bureau d’études.
-
-Fonctionnalités :
-
-Affichage des tâches planifiées et réalisées pour un projet
-
-Affichage des tâches réalisées par un employé
-
-Méthodes pour filtrer les tâches par prix ou par dates
-
-Exemple d’affichage :
-
-Projet : 4      Nom : Gestion de stock     Date début : 14 Janvier 2013
+Projet : 4 Nom : Gestion de stock Date début : 14 Janvier 2013
 Liste des tâches:
-Num Nom            Date Début Réelle   Date Fin Réelle
-12  Analyse        10/02/2013          20/02/2013
-13  Conception     10/03/2013          15/03/2013
-14  Développement  10/04/2013          25/04/2013
+Num Nom Date Début Réelle Date Fin Réelle
+12 Analyse 10/02/2013 20/02/2013
+13 Conception 10/03/2013 15/03/2013
+14 Développement 10/04/2013 25/04/2013
 
 
-Screenshots : <img width="957" height="540" alt="EX2" src="https://github.com/user-attachments/assets/1e6bb83a-8966-49fd-a59b-ae98157b82f1" />
+## 🎯 Exercice 3 – Gestion de l'État Civil
 
+### Contexte
+Système de gestion des citoyens et relations matrimoniales dans une province.
 
+### Fonctionnalités Implémentées
+- ✅ Gestion des hommes, femmes et mariages
+- ✅ Suivi du nombre d'enfants par mariage
+- ✅ Recherche des épouses d'un homme donné
+- ✅ Détection des femmes mariées plusieurs fois
+- ✅ Filtrage des hommes avec 4 femmes entre deux dates
 
-Exercice 3 – Gestion de l’état civil
-
-Contexte :
-Gérer les citoyens et leurs relations matrimoniales dans une province.
-
-Fonctionnalités :
-
-Gestion des hommes et femmes, mariages et nombre d’enfants
-
-Affichage des épouses d’un homme donné
-
-Affichage des femmes mariées deux fois ou plus
-
-Affichage des hommes mariés à quatre femmes entre deux dates
-
-Exemple d’affichage :
+### Exemple de Sortie
 
 Nom : SAFI SAID
 Mariages En Cours :
-1. Femme : SALIMA RAMI   Date Début : 03/09/1990    Nbr Enfants : 4
-2. Femme : AMAL ALI      Date Début : 03/09/1995    Nbr Enfants : 2
-3. Femme : WAFA ALAOUI   Date Début : 04/11/2000    Nbr Enfants : 3
+
+Femme : SALIMA RAMI Date Début : 03/09/1990 Nbr Enfants : 4
+
+Femme : AMAL ALI Date Début : 03/09/1995 Nbr Enfants : 2
+
+Femme : WAFA ALAOUI Date Début : 04/11/2000 Nbr Enfants : 3
 
 Mariages échoués :
-1. Femme : KARIMA ALAMI  Date Début : 03/09/1989    Date Fin : 03/09/1990    Nbr Enfants : 0
+
+Femme : KARIMA ALAMI Date Début : 03/09/1989 Date Fin : 03/09/1990 Nbr Enfants : 0
+
+## 🚀 Technologies Utilisées
+
+- **Java** - Langage de programmation
+- **Maven** - Gestion des dépendances
+- **Architecture en couches** - Séparation des responsabilités
+- **Programmation Orientée Objet** - Modélisation du domaine
+
+## 📋 Prérequis
+
+- Java JDK 8 ou supérieur
+- Maven 3.6 ou supérieur
+- IDE (IntelliJ IDEA, Eclipse, ou VS Code)
 
 
-Screenshots :<img width="960" height="510" alt="ex3-1" src="https://github.com/user-attachments/assets/60d72fca-16ec-4608-b578-6d5b8a8b7f26" />
-<img width="960" height="510" alt="ex3-2" src="https://github.com/user-attachments/assets/2c6f140f-5bfb-4b1f-a58f-d64c5d0cbcda" />
-
-
-
-Structure du projet
-/Evaluation
-│
-├─ /src
-│   ├─ /main/java/ma/projet/classes    # Entités
-│   ├─ /main/java/ma/projet/service    # Services
-│   ├─ /main/java/ma/projet/dao        # Interface DAO
-│   └─ /main/java/ma/projet/test       # Programmes de test
-│
-├─ /screens                           # Screenshots des exercices
-├─ pom.xml                             # Projet Maven
-└─ README.md
-
-Instructions pour exécuter
-
-Cloner le dépôt :
-
-git clone https://github.com/hassaneGuedad/Evaluation-Architecture-Microservices-.git
-
-
-Ouvrir le projet dans IntelliJ IDEA ou Eclipse
-
-Compiler et exécuter les classes Main1.java, Main2.java et Main3.java pour tester les exercices
-
-Vérifier les sorties console pour valider les fonctionnalités
